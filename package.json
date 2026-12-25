@@ -17,8 +17,8 @@
     "pinia": "^4.0.2",
     "pinia-plugin-persistedstate": "^4.7.1",
     "qrcode": "^1.5.4",
-    "vue": "^3.5.44",
-    "vue-i18n": "^11.4.17",
+    "vue": "^3.5.48",
+    "vue-i18n": "^11.6.0",
     "vue-router": "^4.6.4"
   },
   "devDependencies": {
