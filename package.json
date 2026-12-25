@@ -36,7 +36,7 @@
     "msw": "^2.15.0",
     "playwright": "^1.62.1",
     "typescript": "~5.7.2",
-    "vite": "^6.4.5",
+    "vite": "^6.4.6",
     "vitest": "^4.1.12",
     "vue-tsc": "^3.3.14"
   },
@@ -47,10 +47,10 @@
   },
   "overrides": {
     "editorconfig": {
-      "minimatch": "^11.0.4"
+      "minimatch": "^11.0.27"
     },
     "js-beautify": {
-      "glob": "^14.0.3"
+      "glob": "^14.0.9"
     }
   }
 }
